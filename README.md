@@ -6,7 +6,7 @@ I am co-founder and Country MD Italy of NDI (New Digital Intelligence), an AI ag
 
 In 2025 I started running a personal system of AI agents. 
 
-| Repository | What it is so far |
+| Repository | What it is |
 |---|---|
 | [evidence-check](https://github.com/egidiopasquinetti/evidence-check) | Checks a document claim by claim against its sources. A deterministic script does the counting and three Claude agents do the reading; fixed tests, a re-check and a spending cap gate each batch. On an invented example of 29 claims with 3 planted errors, a run with real models found all 3, at about $0.10 per claim |
 | [skill-vetter](https://github.com/egidiopasquinetti/skill-vetter) | Checks a third-party Claude skill or plugin before you install it: a pinned commit, a static scan and an agent with no tools that reads only the flagged lines and fills a one-page decision sheet |
